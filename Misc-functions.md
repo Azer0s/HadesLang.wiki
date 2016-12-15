@@ -1,0 +1,74 @@
+## Dump variables
+dumpVars:{num|dec|word|binary|all}
+
+## Get datatype of a variable
+type:{varname}
+<br>
+**Examples - Console**
+```
+foo as num reachable
+
+type:foo
+```
+
+***
+
+**Examples - Script**
+```
+foo as num reachable
+bar as word reachable
+
+bar = type:foo
+out:bar
+```
+
+## Assign a non word to a word
+{wordvariable} = out:{nonword}
+<br>
+**Examples**
+```
+foo as word reachable = out:3+7
+foo as word reachable = out:[true or false]
+```
+
+## Calling a method in an object
+{objectname}->{methodname}:{parameters}
+
+If there are no input parameters, parameters is void
+<br>
+**Examples**
+```
+func print[]
+out:'foo'
+endfunc
+
+func printWord[word w]
+out:{param.w}
+endfunc
+```
+
+```
+a->print:void
+a->printWord:'bar'
+```
+## Loading other scriptfiles
+
+load {filename} - Loads and executes the file as a script.
+<br>
+load {filename} as {varname} - Loads the script and puts it into a variable.
+
+**Examples**
+```
+load:‘Helloworld.hades‘ 
+load:'Helloworld.hades‘ as a (loads the script and puts it into a)
+a->print:void
+
+```
+
+## Exiting a program
+exit:{exitcode}
+<br>
+**Examples**
+```
+exit:0
+```

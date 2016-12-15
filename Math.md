@@ -1,5 +1,6 @@
 ## Calculating
 num1 (+|-|/|*) num2 ...
+(Sqrt|Sin|Cos|Tan) (num1)
 
 **Examples - Console**
 ```

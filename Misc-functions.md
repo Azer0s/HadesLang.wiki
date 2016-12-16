@@ -68,7 +68,7 @@ load {filename} as {varname} - Loads the script and puts it into a variable.
 **Examples**
 ```
 load:‘Helloworld.hades‘ 
-load:'Helloworld.hades‘ as a (loads the script and puts it into a)
+load:'Helloworld.hades‘ as a
 a->print:void
 
 ```

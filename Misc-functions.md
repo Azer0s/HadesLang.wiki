@@ -18,8 +18,7 @@ type:foo
 foo as num reachable
 bar as word reachable
 
-bar = type:foo
-out:bar
+out:[type:bar]
 ```
 
 ## Assign a non word to a word

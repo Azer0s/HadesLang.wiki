@@ -13,7 +13,7 @@ bar as binary reachable = [{foo} is 18 or false]
 
 **Examples**
 ```
-{foo} + 10
+[{foo} + 10]
 [{foo} is 28]
 ```
 

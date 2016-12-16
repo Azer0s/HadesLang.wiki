@@ -22,7 +22,7 @@ out:cos(45)-0.5
 ```
 
 ## Mathematical comparison
-[num {is|not|smaller|bigger|smallerIs|biggerIs} num1 ….]
+[num1 {is|not|smaller|bigger|smallerIs|biggerIs} num2 ….]
 
 **Examples - Console**
 ```

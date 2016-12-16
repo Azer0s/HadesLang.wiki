@@ -1,3 +1,12 @@
+## Nested methods
+method1:[method2:parameters]
+
+**Examples**
+```
+foo as num reachable = 12
+out:[uload:foo]
+```
+
 ## Dump variables
 dumpVars:{num|dec|word|binary|all}
 

@@ -7,6 +7,17 @@ foo as num reachable = 12
 out:[uload:foo]
 ```
 
+## Concatenate words
+word1 + word2
+
+**Examples**
+```
+foo as word reachable = 'Hello '
+
+out:{foo} + 'world'
+out:'How ' + 'are ' + 'you?'
+```
+
 ## Dump variables
 dumpVars:{num|dec|word|binary|all}
 

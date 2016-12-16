@@ -1,5 +1,5 @@
 ## Logic
-[condition {or|and|is|not} condition1 ….]
+[condition {or|and|is|not|xor} condition1 ….]
 
 **Examples - Console**
 ```

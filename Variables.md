@@ -17,6 +17,12 @@ bar as binary reachable = [{foo} is 18 or false]
 [{foo} is 28]
 ```
 
+## Check if variable exists
+**Examples**
+```
+exists:foo
+```
+
 ## Unload variables
 **Examples**
 ```

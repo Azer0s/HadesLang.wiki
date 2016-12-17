@@ -29,7 +29,9 @@ clear
 ```
 
 ## Dump variables
+```
 dumpVars:{num|dec|word|binary|all}
+```
 
 ## Get datatype of a variable
 type:{varname}

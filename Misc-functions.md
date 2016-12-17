@@ -18,6 +18,16 @@ out:{foo} + 'world'
 out:'How ' + 'are ' + 'you?'
 ```
 
+## Stop execution of a script file
+```
+stopExec
+```
+
+## Clear console
+```
+clear
+```
+
 ## Dump variables
 dumpVars:{num|dec|word|binary|all}
 

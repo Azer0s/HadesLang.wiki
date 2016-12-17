@@ -3,7 +3,7 @@ num1 (+|-|/|*) num2 ...
 <br>
 (Sqrt|Sin|Cos|Tan|Pow) (num1)
 
-Numbers can also be Pi
+Numbers can also be Pi or the Euler's constant (E)
 
 **Examples - Console**
 ```

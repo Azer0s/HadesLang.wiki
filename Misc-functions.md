@@ -41,6 +41,21 @@ bar as word reachable
 out:[type:bar]
 ```
 
+## Get data type from data
+dtype:data
+
+**Examples - Console**
+```
+[rand:void]
+```
+
+***
+
+**Examples - Script**
+```
+[dtype:[rand:void]]
+```
+
 ## Assign a non word to a word
 {wordvariable} = out:{nonword}
 <br>

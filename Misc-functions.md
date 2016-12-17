@@ -46,14 +46,14 @@ dtype:data
 
 **Examples - Console**
 ```
-[rand:void]
+dtype:[rand:void]
 ```
 
 ***
 
 **Examples - Script**
 ```
-[dtype:[rand:void]]
+out:[dtype:[rand:void]]
 ```
 
 ## Assign a non word to a word

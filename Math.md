@@ -1,7 +1,9 @@
 ## Calculating
 num1 (+|-|/|*) num2 ...
 <br>
-(Sqrt|Sin|Cos|Tan) (num1)
+(Sqrt|Sin|Cos|Tan|Pow) (num1)
+
+Numbers can also be Pi
 
 **Examples - Console**
 ```

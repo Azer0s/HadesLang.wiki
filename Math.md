@@ -39,3 +39,12 @@ out:cos(45)-0.5
 out:[3+7 is 10]
 out:[3 not 3]
 ```
+
+## Random Numbers
+rand:(void|maximum)
+
+**Examples**
+```
+out:[rand:void]
+out:[rand:100]
+```

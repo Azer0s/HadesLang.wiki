@@ -28,29 +28,9 @@ stopExec
 clear
 ```
 
-## Dump variables
+## Prevent the Interpreter from deleting variables a script created
 ```
-dumpVars:{num|dec|word|binary|all}
-```
-
-## Get datatype of a variable
-type:{varname}
-<br>
-**Examples - Console**
-```
-foo as num reachable
-
-type:foo
-```
-
-***
-
-**Examples - Script**
-```
-foo as num reachable
-bar as word reachable
-
-out:[type:bar]
+eraseVars:0
 ```
 
 ## Get data type from data

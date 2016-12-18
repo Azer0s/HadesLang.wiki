@@ -23,6 +23,31 @@ bar as binary reachable = [{foo} is 18 or false]
 exists:foo
 ```
 
+## Dump variables
+```
+dumpVars:{num|dec|word|binary|all}
+```
+
+## Get datatype of a variable
+type:{varname}
+<br>
+**Examples - Console**
+```
+foo as num reachable
+
+type:foo
+```
+
+***
+
+**Examples - Script**
+```
+foo as num reachable
+bar as word reachable
+
+out:[type:bar]
+```
+
 ## Unload variables
 **Examples**
 ```

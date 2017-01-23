@@ -38,11 +38,6 @@ clear
 eraseVars:0
 ```
 
-## Override the access types of a variable
-```
-overrideAccess:0
-```
-
 ## Get data type from data
 dtype:data
 

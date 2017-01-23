@@ -23,6 +23,11 @@ out:'How ' + 'are ' + 'you?'
 stopExec
 ```
 
+## Stop execution of loop
+```
+break
+```
+
 ## Clear console
 ```
 clear

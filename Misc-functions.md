@@ -40,7 +40,7 @@ eraseVars:0
 
 ## Override the access types of a variable
 ```
-eraseVars:0
+overrideAccess:0
 ```
 
 ## Get data type from data

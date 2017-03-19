@@ -18,6 +18,11 @@ out:{foo} + 'world'
 out:'How ' + 'are ' + 'you?'
 ```
 
+## Return a value
+```
+put {varname}
+```
+
 ## Stop execution of a script file
 ```
 stopExec

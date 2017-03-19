@@ -4,4 +4,4 @@
 * [Math](https://github.com/Azer0s/HadesLang/wiki/Math)
 * [Conditions and loops](https://github.com/Azer0s/HadesLang/wiki/Conditions-and-loops)
 * [Misc functions](https://github.com/Azer0s/HadesLang/wiki/Misc-functions)
-![](https://raw.githubusercontent.com/Azer0s/HadesLang/master/HadesMobile/Resources/drawable/Icon.png)
+![](https://raw.githubusercontent.com/Azer0s/HadesLang/master/HadesLang/Icon.png)

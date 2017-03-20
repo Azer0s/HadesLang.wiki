@@ -17,7 +17,7 @@ foo as word reachable
 in:foo
 ```
 
-## Toogle the Script output
+## Toggle the Script output
 ```
 scriptOutput:0|1
 ```

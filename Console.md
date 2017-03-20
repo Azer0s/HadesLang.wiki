@@ -16,3 +16,8 @@ in:{wordvariable}
 foo as word reachable
 in:foo
 ```
+
+## Toogle the Script output
+```
+scriptOutput:0|1
+```

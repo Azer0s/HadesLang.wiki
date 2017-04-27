@@ -78,14 +78,19 @@ func print[]
 out:'foo'
 endfunc
 
-func printWord[word w]
+func printWord[word w,num a]
+a as num closed = 0
+
+runala[a not b]
 out:{param.w}
+a = {a} + 1
+endrunala
 endfunc
 ```
 
 ```
-a->print:void
-a->printWord:'bar'
+a->print:[void]
+a->printWord:['bar',2]
 ```
 ## Loading other scriptfiles
 

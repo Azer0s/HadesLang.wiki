@@ -1,8 +1,7 @@
 # Hades - Breathing new life into scripting
-*Tired of seeing the same old scripting language over and over again?*
-<br>
+![](https://travis-ci.org/Azer0s/HadesLang.svg?branch=master)
+
 *Hades is a scripting language built from scratch!*
-<br>
 <br>
 Here are a few examples of the language in action:
 

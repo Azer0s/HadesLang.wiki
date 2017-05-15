@@ -1,4 +1,4 @@
-# Hades - Breathing new life into scripting
+# HadesLang - A simple embedding language built on .Net
 [![Build Status](https://travis-ci.org/Azer0s/HadesLang.svg?branch=master)](https://travis-ci.org/Azer0s/HadesLang)
 
 

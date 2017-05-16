@@ -75,16 +75,16 @@ If there are no input parameters, parameters is void
 **Examples**
 ```
 func print[]
-out:'foo'
+    out:'foo'
 endfunc
 
 func printWord[word w,num a]
-a as num closed = 0
+    a as num closed = 0
 
-runala[a not b]
-out:{param.w}
-a = {a} + 1
-endrunala
+    asLongAs[a not b]
+        out:{param.w}
+        a = {a} + 1
+    endAsLongAs
 endfunc
 ```
 

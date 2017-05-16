@@ -25,27 +25,25 @@ endcase
 **Examples**
 ```
 case[{foo} is 18]
-out:'foo is 18!'
+    out:'foo is 18!'
 endcase
 
 case[{bar} smallerIs 18]
-out:'bar is smaller or equals 18'
+    out:'bar is smaller or equals 18'
 endcase
 ```
 
 ## Loops
 
-runala = Run as long as
-
-runala[logic|mathematical comparison]
+asLongAs[logic|mathematical comparison]
 <br>
 //do stuff
 <br>
-endrunala
+endAsLongAs
 
 **Examples**
 ```
-runala[3+7 is 10]
-out:‘I am a loop‘
-endrunala
+asLongAs[3+7 is 10]
+    out:‘I am a loop‘
+endAsLongAs
 ```

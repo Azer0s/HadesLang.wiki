@@ -9,7 +9,7 @@ out:a->GetData:void
 out:[(true or false) and (false and true) or false and true]
 ```
 ## Reading from the console
-in:{wordvariable}
+in:{variable}
 <br>
 **Examples**
 ```

@@ -22,6 +22,41 @@ out:'Hello world'
 ```
 
 ## Fibonacci Numbers
+### OOP Based
+
+***
+
+### fibonacci.hades
+```
+func fib[]
+    a as num closed = 1
+    b as num closed = 1
+
+    asLongAs[true]
+        out:a
+        out:b
+
+        a = {a} + {b}
+        b = {a} + {b}
+
+        case[{a} bigger 10000]
+	    put a
+        endCase
+    endAsLongAs
+endfunc
+```
+### main.hades
+```
+load:'fibonacci.hades' as a
+b as num reachable = a->fib:[]
+out:' '
+out:b
+```
+### As script
+
+***
+
+### fibonacci.hades
 ```
 a as num closed = 1
 b as num closed = 1
@@ -34,11 +69,14 @@ asLongAs[true]
     b = {a} + {b}
 
     case[{a} bigger 10000]
-        put a
+	put a
     endCase
 endAsLongAs
 ```
-
+### From console
+```
+load:'fibonacci.hades'
+```
 ## Overarching variables
 ### foo.hades
 ```

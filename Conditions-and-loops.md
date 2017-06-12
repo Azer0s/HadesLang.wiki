@@ -2,7 +2,7 @@
 [condition {or|and|is|not|xor} condition1 ….]
 
 **Examples - Console**
-```
+```vb
 [true or false]
 [(3+7 is 10) and false]
 ```
@@ -10,7 +10,7 @@
 ***
 
 **Examples - Script**
-```
+```vb
 out:[true or false]
 out:[(3+7 is 10) and false]
 ```
@@ -23,7 +23,7 @@ case[logic|mathematical comparison]
 endcase
 
 **Examples**
-```
+```vb
 case[{foo} is 18]
     out:'foo is 18!'
 endcase
@@ -42,8 +42,8 @@ asLongAs[logic|mathematical comparison]
 endAsLongAs
 
 **Examples**
-```
+```vb
 asLongAs[3+7 is 10]
-    out:‘I am a loop‘
+    out:'I am a loop'
 endAsLongAs
 ```

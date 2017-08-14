@@ -10,9 +10,9 @@ Here are a few examples of the language in action:
 ## Register a custom function in C#
 ```cs
 var interpreter = new Interpreter(new ConsoleOutput());
-interpreter.RegisterFunction(new Function("print", () =>
+interpreter.RegisterFunction(new Function("print", a =>
 {
-    interpreter.GetFunctionValues().ForEach(Console.WriteLine);
+    a.ToList().ForEach(Console.WriteLine);
 }));
 ```
 
@@ -22,10 +22,6 @@ out:'Hello world'
 ```
 
 ## Fibonacci Numbers
-### OOP Based
-
-***
-
 ### fibonacci.hades
 ```vb
 func fib[]
@@ -36,10 +32,10 @@ func fib[]
         out:a
         out:b
 
-        a = {a} + {b}
-        b = {a} + {b}
+        a = $a + $b
+        b = $a + $b
 
-        case[{a} bigger 10000]
+        case[$a bigger 10000]
 	    put a
         endCase
     endAsLongAs
@@ -48,41 +44,16 @@ endfunc
 ### main.hades
 ```vb
 load:'fibonacci.hades' as a
-b as num reachable = a->fib:[]
+b as num reachable = $a->fib:[]
 out:' '
 out:b
-```
-### As script
-
-***
-
-### fibonacci.hades
-```vb
-a as num closed = 1
-b as num closed = 1
-
-asLongAs[true]
-    out:a
-    out:b
-
-    a = {a} + {b}
-    b = {a} + {b}
-
-    case[{a} bigger 10000]
-	put a
-    endCase
-endAsLongAs
-```
-### From console
-```vb
-load:'fibonacci.hades'
 ```
 ## Overarching variables
 ### foo.hades
 ```vb
 a as num reachable_all = 18
 load:'bar.hades' as b
-b->printA:[]
+$b->printA:[]
 ```
 ### bar.hades
 ```vb

@@ -1,5 +1,4 @@
 ## Writing to the console
-<br>
 **Examples**
 ```vb
 out:foo

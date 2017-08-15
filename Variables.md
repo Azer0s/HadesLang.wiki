@@ -1,20 +1,15 @@
 ## Creating variables
-
-(variable name) as (num|dec|word|bit) (reachable|reachable_all|closed) (=assignment)?
-
 **Examples**
 ```vb
 foo as num closed = 10+8
-bar as bit reachable = [{foo} is 18 or false]
+bar as bit reachable = $foo is 18 or false
 ```
 
 ## Use variables
-{varname}
-
 **Examples**
 ```vb
-[{foo} + 10]
-[{foo} is 28]
+$foo + 10
+$foo is 28
 ```
 
 ## Check if variable exists

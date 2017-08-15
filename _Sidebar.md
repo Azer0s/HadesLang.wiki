@@ -1,4 +1,3 @@
-* [Getting started](https://github.com/Azer0s/HadesLang/wiki/Getting-started)
 * [Console](https://github.com/Azer0s/HadesLang/wiki/Console)
 * [Variables](https://github.com/Azer0s/HadesLang/wiki/Variables)
 * [Math](https://github.com/Azer0s/HadesLang/wiki/Math)

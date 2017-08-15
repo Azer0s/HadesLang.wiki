@@ -9,7 +9,6 @@ out:a->GetData:[]
 out:[(true or false) and (false and true) or false and true]
 ```
 ## Reading from the console
-in:{variable}
 <br>
 **Examples**
 ```vb

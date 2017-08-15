@@ -1,5 +1,4 @@
 ## Writing to the console
-out:variable/value/method/condition
 <br>
 **Examples**
 ```vb

@@ -11,6 +11,7 @@ out:[(true or false) and (false and true) or false and true]
 ## Reading from the console
 <br>
 **Examples**
+
 ```vb
 foo as word reachable
 in:foo

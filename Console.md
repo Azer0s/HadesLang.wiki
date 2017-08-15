@@ -5,7 +5,7 @@ out:variable/value/method/condition
 ```vb
 out:foo
 out:45*9
-out:a->GetData:void
+out:a->GetData:[]
 out:[(true or false) and (false and true) or false and true]
 ```
 ## Reading from the console

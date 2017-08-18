@@ -3,7 +3,7 @@
 ***
 
 [![Build Status](https://travis-ci.org/Azer0s/HadesLang.svg?branch=master)](https://travis-ci.org/Azer0s/HadesLang)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/Azer0s/HadesLang/blob/master/LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-brightgreen.svg)](https://github.com/Azer0s/HadesLang/blob/master/LICENSE)
 
 
 *Hades is a embedded scripting language built from scratch!*
@@ -88,7 +88,7 @@ startTask:t
 
 ## Conditions
 ```vb
-case[Sqrt(9) smallerIs 3]
+case[sqrt(9) smallerIs 3]
     out:'The squareroot of 9 is smaller/equals 3'
 endcase
 ```

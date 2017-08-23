@@ -90,4 +90,4 @@ uload:a
 ```
 
 ## Credits
-![mXparser](https://github.com/mariuszgromada/MathParser.org-mXparser) by Mariusz Gromada
+[mXparser](https://github.com/mariuszgromada/MathParser.org-mXparser) by Mariusz Gromada

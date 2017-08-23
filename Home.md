@@ -32,7 +32,7 @@ func fib[num n]
         put n
     endcase
 
-    put fib:[$n -1] + fib:[$n-2]
+    put fib:[$n-1] + fib:[$n-2]
 endfunc
 ```
 ### main.hades
@@ -88,3 +88,6 @@ endcase
 a as num reachable = 18
 uload:a
 ```
+
+## Credits
+![mXparser](https://github.com/mariuszgromada/MathParser.org-mXparser) by Mariusz Gromada

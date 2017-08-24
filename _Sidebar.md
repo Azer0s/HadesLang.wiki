@@ -1,4 +1,4 @@
-
+* [Home](https://github.com/Azer0s/HadesLang/wiki)
 * [C# implementation](https://github.com/Azer0s/HadesLang/wiki/C%23-implementation)
 * [Settings](https://github.com/Azer0s/HadesLang/wiki/Settings)
 * [Variables](https://github.com/Azer0s/HadesLang/wiki/Variables)

@@ -11,8 +11,8 @@
 Here are a few examples of the language in action:
 
 ## Register a custom function in C#
-```cs
-var interpreter = new Interpreter(new ConsoleOutput());
+```csharp
+var interpreter = new Interpreter(new ConsoleOutput(),new ConsoleOutput());
 interpreter.RegisterFunction(new Function("print", a =>
 {
     a.ToList().ForEach(Console.WriteLine);

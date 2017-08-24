@@ -12,39 +12,40 @@ $foo + 10
 $foo is 28
 ```
 
+## Creating array
+**Examples**
+```vb
+foo as num[*] closed = {1,2,3,4,5,6,7,8,9}
+bar as word[*] reachable = {'Hello world','Hi from hades'}
+```
+
+## Use arrays
+**Examples**
+```vb
+$bar[1]
+$foo[2] + 2
+```
+
 ## Check if variable exists
 **Examples**
 ```vb
 exists:foo
 ```
 
-## Dump variables
-```vb
-dumpVars:{num|dec|word|bit|all}
-```
-
 ## Get datatype of a variable
-type:{varname}
-<br>
-**Examples - Console**
+**Examples**
 ```vb
 foo as num reachable
-
 type:foo
-```
-
-***
-
-**Examples - Script**
-```vb
-foo as num reachable
-bar as word reachable
-
-out:[type:bar]
 ```
 
 ## Unload variables
 **Examples**
 ```vb
 uload:foo
+```
+
+## Dump variables
+```vb
+dumpVars:{num|dec|word|bit|all}
 ```

@@ -43,6 +43,7 @@ type:foo
 **Examples**
 ```vb
 uload:foo
+uload:all //unloads all variables of owner
 ```
 
 ## Dump variables

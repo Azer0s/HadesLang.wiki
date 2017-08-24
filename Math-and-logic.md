@@ -40,6 +40,7 @@ rand:100
 * xor
 * nimp (material nonimplication)
 * cnimp (converse nonimplication)
+
 **Examples**
 ```vb
 true and false

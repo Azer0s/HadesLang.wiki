@@ -16,11 +16,11 @@ a is|not|smaller|bigger|smallerIs|biggerIs b
 
 **Examples**
 ```vb
-[3+7 is 10]
-[3 not 3]
+3+7 is 10
+3 not 3
 ```
 ## Random Numbers
 **Examples**
 ```vb
-out:[rand:100]
+rand:100
 ```

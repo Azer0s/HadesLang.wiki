@@ -47,6 +47,8 @@ uload:all //unloads all variables of owner
 ```
 
 ## Dump variables
+Only available in console mode or if _writeSettings_ is set to _true_ (in `Interpreter.InterpretLine`)
+
 ```vb
 dumpVars:{num|dec|word|bit|all}
 ```

@@ -11,7 +11,7 @@ cos(45)-0.5
 9!
 e/pi
 ```
-## Mathematical comparison
+## Mathematical/word comparison
 * is ==
 * not !=
 * smaller <
@@ -23,7 +23,10 @@ e/pi
 ```vb
 3+7 is 10
 3 not 3
+'Hello' is 'Hello'
+out:[dtype:12] is 'NUM' //1
 ```
+1 - out is needed because the result of dtype is of Datatype NONE
 ## Random Numbers
 **Examples**
 ```vb

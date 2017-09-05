@@ -5,8 +5,6 @@ At the moment only single line comments
 ```
 
 ## Concatenate words
-word1 + word2
-
 **Examples**
 ```vb
 foo as word reachable = 'Hello '
@@ -14,6 +12,16 @@ foo as word reachable = 'Hello '
 out:{foo} + 'world'
 out:'How ' + 'are ' + 'you?'
 ```
+
+## Directives
+```asm
+%alias int num%
+%import test.hades%
+```
+
+_import_ - pastes file
+<br>
+_alias_ - replaces string
 
 ## Return a value
 ```vb

@@ -1,8 +1,10 @@
 ## Comments
-At the moment only single line comments
+### Single line
 ```cs
-//This is a comment
+out:'Hello world \/\/' //This is a comment
 ```
+**Prints:** _Hello world //_
+
 
 ## Concatenate words
 **Examples**

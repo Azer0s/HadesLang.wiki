@@ -41,6 +41,8 @@ dtype:[rand:void]
 ```
 
 ## Assign a non word to a word
+Usually any data can be assigned to a word, but if you want to do this manually, you could do this like so:
+<br>
 **Examples**
 ```vb
 foo as word reachable = out:3+7

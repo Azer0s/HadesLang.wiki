@@ -23,6 +23,13 @@ _import_ - pastes file
 <br>
 _alias_ - replaces string
 
+## Print all aliases
+Only available in console mode or if _writeSettings_ is set to _true_ (in `Interpreter.InterpretLine`)
+
+```vb
+aliasinfo
+```
+
 ## Return a value
 ```vb
 put {varname}

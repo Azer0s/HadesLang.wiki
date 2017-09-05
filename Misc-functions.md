@@ -9,7 +9,7 @@ At the moment only single line comments
 ```vb
 foo as word reachable = 'Hello '
 
-out:{foo} + 'world'
+out:$foo + 'world'
 out:'How ' + 'are ' + 'you?'
 ```
 
@@ -26,11 +26,6 @@ _alias_ - replaces string
 ## Return a value
 ```vb
 put {varname}
-```
-
-## Stop execution of loop
-```vb
-break
 ```
 
 ## Clear console
@@ -57,13 +52,11 @@ foo as word reachable = out:[true or false]
 ```vb
 load:‘Helloworld.hades‘ //Loads and executes the file as a script.
 load:'Helloworld.hades‘ as a //Loads the script and puts it into a variable.
-a->print:void
+$a->print:[]
 
 ```
 
 ## Exiting a program
-exit:{exitcode}
-<br>
 **Examples**
 ```vb
 exit:0

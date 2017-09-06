@@ -21,7 +21,8 @@ out:'How ' + 'are ' + 'you?'
 
 %alias int num%
 %alias string 'word closed'%
-%alias unsigned int num%
+%alias my int num%
+%alias for iterateFor%
 ```
 
 _import_ - pastes file

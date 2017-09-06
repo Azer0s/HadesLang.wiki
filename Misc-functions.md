@@ -17,10 +17,11 @@ out:'How ' + 'are ' + 'you?'
 
 ## Directives
 ```asm
+%import test.hades%
+
 %alias int num%
 %alias string 'word closed'%
 %alias unsigned int num%
-%import test.hades%
 ```
 
 _import_ - pastes file

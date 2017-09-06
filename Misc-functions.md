@@ -18,6 +18,8 @@ out:'How ' + 'are ' + 'you?'
 ## Directives
 ```asm
 %alias int num%
+%alias string 'word closed'%
+%alias unsigned int num%
 %import test.hades%
 ```
 

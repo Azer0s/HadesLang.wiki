@@ -69,6 +69,8 @@ foo as word reachable = out:[true or false]
 **Examples**
 ```vb
 load:‘Helloworld.hades‘ //Loads and executes the file as a script.
+b as word closed = 'iterate.hades'
+load:$b
 load:'Helloworld.hades‘ as a //Loads the script and puts it into a variable.
 $a->print:[]
 

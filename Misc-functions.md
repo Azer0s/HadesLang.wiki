@@ -1,3 +1,6 @@
+## Multiline input in console
+Press tab to enter or to exit. Multiline input will execute as script.
+
 ## Comments
 ### Single line
 ```cs

@@ -19,3 +19,6 @@ debug:0|1
 ```vb
 cacheCalculations:0|1
 ```
+
+## Default library location
+Default library location can be set by creating a file called _`deflib`_ in the folder where the _`Interpreter.dll`_ is and writing the path into the first line.

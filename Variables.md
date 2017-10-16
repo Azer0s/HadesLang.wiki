@@ -1,4 +1,17 @@
 ## Creating variables
+
+**Datatypes**
+- word
+- num
+- dec
+- bit
+- object
+
+**Access modifier**
+- closed
+- reachable
+- reachable_all
+
 **Examples**
 ```vb
 foo as num closed = 10+8

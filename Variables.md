@@ -27,7 +27,10 @@ $foo is 28
 with 'fib.hades' as a
 ```
 
-## Creating array
+## Creating arrays
+
+**_Object arrays are not possible at the time_**
+
 **Examples**
 ```vb
 foo as num[*] closed = {1,2,3,4,5,6,7,8,9}

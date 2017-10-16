@@ -3,6 +3,7 @@
 ```vb
 foo as num closed = 10+8
 bar as bit reachable = $foo is 18 or false
+a as object closed
 ```
 
 ## Use variables
@@ -10,6 +11,7 @@ bar as bit reachable = $foo is 18 or false
 ```vb
 $foo + 10
 $foo is 28
+with 'fib.hades' as a
 ```
 
 ## Creating array

@@ -2,13 +2,13 @@
 
 **Examples**
 ```vb
-case[$foo is 18]
+if[$foo is 18]
     out:'foo is 18!'
-endcase
+endIf
 
-case[($n is 0) or ($n is 1)]
+if[($n is 0) or ($n is 1)]
     out:'n is 0 or 1'
-endcase
+endIf
 ```
 
 ## Loops
@@ -16,19 +16,19 @@ endcase
 **Examples**
 ```vb
 a as num closed = 1
-asLongAs[$a smaller 10]
+while[$a smaller 10]
     out:'I am a loop'
     $a++
-endAsLongAs
+endWhile
 ```
 
 ## Foreach
 ```vb
-iterateFor[num a in range:[0,10]]
+for[num a in range:[0,10]]
     out:a
-endIterateFor
+endFor
 
-iterateFor[word a in {'Hello','World','Test'}]
+for[word a in {'Hello','World','Test'}]
     out:a
-endIterateFor
+endFor
 ```

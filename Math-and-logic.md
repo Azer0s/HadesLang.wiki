@@ -36,6 +36,7 @@ rand:100
 ## Boolean algebra
 * and
 * or
+* inv
 * imp (implication)
 * nand
 * nor
@@ -48,4 +49,5 @@ rand:100
 ```vb
 true and false
 true imp true
+inv true
 ```

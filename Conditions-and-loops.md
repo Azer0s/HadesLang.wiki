@@ -1,4 +1,4 @@
-## Conditions
+## Conditions - if
 
 **Examples**
 ```vb
@@ -11,6 +11,19 @@ if[($n is 0) or ($n is 1)]
 end
 ```
 
+## Conditions - unless
+
+_Inverted if_
+
+```vb
+unless[$foo is 18]
+    out:'foo is not 18!'
+end
+
+unless[$n smaller 0]
+    out:'n is not smaller 0'
+end
+```
 ## Loops
 
 **Examples**

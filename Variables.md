@@ -44,6 +44,16 @@ $bar[1]
 $foo[2] + 2
 ```
 
+## Raw
+
+_Gets raw data from word_
+
+**Examples**
+```vb
+a as bit closed = raw:[in:[]]
+b as num closed = raw:['32']
+```
+
 ## Check if variable exists
 **Examples**
 ```vb

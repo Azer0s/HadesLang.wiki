@@ -18,6 +18,13 @@ out:$foo + 'world'
 out:'How ' + 'are ' + 'you?'
 ```
 
+## Input
+```vb
+in:[]
+```
+
+_Returns a word_
+
 ## Directives
 ```asm
 %import test.hades%

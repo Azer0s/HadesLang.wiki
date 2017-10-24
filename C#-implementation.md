@@ -5,6 +5,7 @@ var interpreter = new Interpreter(new ConsoleOutput(),new ConsoleOutput()/*Or yo
 interpreter.RegisterFunction(new Function("print", a =>
 {
     a.ToList().ForEach(Console.WriteLine);
+    return string.Empty;
 }));
 ```
 

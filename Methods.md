@@ -23,3 +23,8 @@ func t1[num a, num b]
   out:$a + $b
 end
 ```
+
+## Return a value
+```vb
+put
+```

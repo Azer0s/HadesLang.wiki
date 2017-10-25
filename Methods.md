@@ -1,4 +1,6 @@
 ## Method guards
+
+**Examples**
 ```vb
 func t1[num a] requires $a is 325
   out:'a is 325'
@@ -14,6 +16,8 @@ end
 ```
 
 ## Override methods
+
+**Examples**
 ```vb
 func t1[num a]
   out:a
@@ -27,4 +31,10 @@ end
 ## Return a value
 ```vb
 put
+```
+
+**Examples**
+```vb
+put $a
+put 'Hello world'
 ```

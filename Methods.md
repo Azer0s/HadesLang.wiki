@@ -1,19 +1,15 @@
 ## Method guards
 ```vb
 func t1[num a] requires $a is 325
-  out:'Hello world'
-  put 'Hello world'
+  out:'a is 325'
 end
 
 func t1[num a] requires $a smaller 10
-  b as num closed = $a * 2
-  out:b
-  put $b
+  out:'a is smaller 10'
 end
 
 func t1[num a] requires $a is 11
-  out:'22'
-  put 'Test'
+  out:'a is 11'
 end
 ```
 
@@ -24,8 +20,6 @@ func t1[num a]
 end
 
 func t1[num a, num b]
-  out:a
-  out:b
-  put $a + $b
+  out:$a + $b
 end
 ```

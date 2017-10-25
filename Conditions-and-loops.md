@@ -15,6 +15,7 @@ end
 
 _Inverted if_
 
+**Examples**
 ```vb
 unless[$foo is 18]
     out:'foo is not 18!'
@@ -36,6 +37,8 @@ end
 ```
 
 ## Foreach
+
+**Examples**
 ```vb
 for[num a in range:[0,10]]
     out:a

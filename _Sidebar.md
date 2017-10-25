@@ -3,6 +3,7 @@
 * [Settings](https://github.com/Azer0s/HadesLang/wiki/Settings)
 * [Variables](https://github.com/Azer0s/HadesLang/wiki/Variables)
 * [Math and logic](https://github.com/Azer0s/HadesLang/wiki/Math-and-logic)
+* [Methods](https://github.com/Azer0s/HadesLang/wiki/Methods)
 * [Conditions and loops](https://github.com/Azer0s/HadesLang/wiki/Conditions-and-loops)
 * [Misc functions](https://github.com/Azer0s/HadesLang/wiki/Misc-functions)
 ![](https://raw.githubusercontent.com/Azer0s/HadesLang/master/HadesLang/Icon.png)

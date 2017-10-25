@@ -17,18 +17,6 @@ foo as word reachable = 'Hello '
 out:$foo + 'world'
 out:'How ' + 'are ' + 'you?'
 ```
-## Override methods
-```vb
-func t1[num a]
-  out:a
-end
-
-func t1[num a, num b]
-  out:a
-  out:b
-  put $a + $b
-end
-```
 
 ## Input
 ```vb

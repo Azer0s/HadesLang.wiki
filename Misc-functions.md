@@ -45,11 +45,6 @@ Only available in console mode or if _writeSettings_ is set to _true_ (in `Inter
 aliasinfo
 ```
 
-## Return a value
-```vb
-put {varname}
-```
-
 ## Clear console
 ```vb
 clear

@@ -51,3 +51,17 @@ true and false
 true imp true
 inv true
 ```
+
+## Binary operations
+* @and
+* @or
+* @xor
+* lshift
+* rshift
+
+**Examples**
+```vb
+1 lshift 4
+1 @and 2
+16 @or 2
+```

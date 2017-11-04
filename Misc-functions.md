@@ -6,6 +6,7 @@ Press tab to enter or to exit. Multiline input will execute as script.
 ```vb
 with 'fibrec.hades' as a
 $a->fib:[5] |> out:[??] |> doStuff:[??,55]
+b as num = in:[] |> raw:[??]
 ```
 
 _String before `|>` replaces `??` in statement after `|>`_

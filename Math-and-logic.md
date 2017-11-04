@@ -52,7 +52,7 @@ true imp true
 inv true
 ```
 
-## Binary operations
+## Bitwise operations
 * @and
 * @or
 * @xor
@@ -64,4 +64,5 @@ inv true
 1 lshift 4
 1 @and 2
 16 @or 2
+13 @and 10
 ```

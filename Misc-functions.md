@@ -1,6 +1,15 @@
 ## Multiline input in console
 Press tab to enter or to exit. Multiline input will execute as script.
 
+## Pipeline operator
+
+```vb
+with 'fibrec.hades' as a
+$a->fib:[5] |> out:[??] |> doStuff:[??,55]
+```
+
+_String before `|>` replaces `??` in statement after `|>`_
+
 ## Comments
 ### Single line
 ```cs

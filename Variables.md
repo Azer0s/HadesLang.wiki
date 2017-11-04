@@ -44,6 +44,20 @@ $bar[1]
 $foo[2] + 2
 ```
 
+## Simple creation
+
+With both arrays and normal variables, the access modifier can be left out. 
+<br>
+The access modifier for variables without explicit modifier is `closed`.
+
+**Examples**
+```vb
+a as num = 22
+b as bit = true
+c as num[*] = {1,2,3,4,5}
+```
+
+
 ## Raw
 
 _Gets raw data from word_

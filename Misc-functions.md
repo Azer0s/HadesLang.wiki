@@ -11,6 +11,13 @@ b as num = in:[] |> raw:[??]
 
 _String before `|>` replaces `??` in statement after `|>`_
 
+## Reflection
+```vb
+getfields:[]
+```
+
+_Returns a word array with the names of declared variables, the current scope can access_
+
 ## Comments
 ### Single line
 ```cs

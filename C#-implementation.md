@@ -9,6 +9,11 @@ interpreter.RegisterFunction(new Function("print", a =>
 }));
 ```
 
+## Register an alias in C#
+```csharp
+Evaluator.AliasManager.Add("clear","cls");
+```
+
 ## Debugging your code
 
 ```csharp

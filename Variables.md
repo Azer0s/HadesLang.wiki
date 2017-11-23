@@ -10,7 +10,7 @@
 **Access modifier**
 - closed
 - reachable
-- reachable_all
+- global
 
 **Examples**
 ```vb

@@ -57,6 +57,20 @@ b as bit = true
 c as num[*] = {1,2,3,4,5}
 ```
 
+## Unspecified datatype
+In Hades, it is possible to create variables without a datatype.
+<br>
+As soon as the variable is assigned, it gets the datatype of the data to assign.
+
+**Examples**
+```vb
+a as *
+a = 22
+
+b as * = 'Hello world'
+
+c as *
+```
 
 ## Raw
 

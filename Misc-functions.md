@@ -86,8 +86,8 @@ foo as word reachable = out:[true or false]
 ## Loading other scriptfiles
 **Examples**
 ```vb
-with ‘Helloworld.hades‘ //Loads and executes the file as a script.
-b as word closed = 'iterate.hades'
+with ‘Helloworld‘ //Loads and executes the file as a script.
+b as word closed = 'iterate'
 with $b
 with 'Helloworld.hades‘ as a //Loads the script and puts it into a variable.
 $a->print:[]

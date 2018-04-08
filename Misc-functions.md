@@ -4,7 +4,7 @@ Press tab to enter or to exit. Multiline input will execute as script.
 ## Pipeline operator
 
 ```vb
-with 'fibrec.hades' as a
+with 'fibrec.hd' as a
 $a->fib:[5] |> out:[??] |> doStuff:[??,55]
 b as num = in:[] |> raw:[??]
 ```
@@ -44,7 +44,7 @@ _Returns a word_
 
 ## Directives
 ```asm
-%import test.hades%
+%import test.hd%
 
 %alias int num%
 %alias string 'word closed'%
@@ -96,7 +96,7 @@ foo as word reachable = out:[true or false]
 with ‘Helloworld‘ //Loads and executes the file as a script.
 b as word closed = 'iterate'
 with $b
-with 'Helloworld.hades‘ as a //Loads the script and puts it into a variable.
+with 'Helloworld.hd‘ as a //Loads the script and puts it into a variable.
 $a->print:[]
 
 ```

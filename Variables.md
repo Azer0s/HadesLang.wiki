@@ -24,7 +24,7 @@ a as object closed
 ```vb
 $foo + 10
 $foo is 28
-with 'fib.hades' as a
+with 'fib.hd' as a
 ```
 
 ## Creating arrays

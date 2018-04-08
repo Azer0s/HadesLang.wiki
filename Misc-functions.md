@@ -49,11 +49,18 @@ _Returns a word_
 %alias int num%
 %alias string 'word closed'%
 %alias my int num%
+
+%optimize%
+%no-runtime-optimize%
 ```
 
-_import_ - pastes file
+_import_ - Pastes file
 <br>
-_alias_ - replaces string
+_alias_ - Replaces string
+<br>
+_optimize_ - Preemptively optimizes file
+<br>
+_no-runtime-optimize_ - Disables optimization during runtime
 
 ## Print all aliases
 Only available in console mode or if _writeSettings_ is set to _true_ (in `Interpreter.InterpretLine`)

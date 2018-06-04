@@ -106,3 +106,8 @@ $a->print:[]
 ```vb
 exit:0
 ```
+
+## Version screen
+`dotnet HadesLang.dll -v`
+<br>
+`dotnet HadesLang.dll --version`
